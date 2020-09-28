@@ -1,19 +1,44 @@
-[PostCSS 8](https://github.com/postcss/postcss/releases/tag/8.0.0) do not bring significant API changes for end-users. We dropped support for old Node.js versions, but API was not changed.
+[PostCSS 8](https://github.com/postcss/postcss/releases/tag/8.0.0) does not bring significant API changes for end-users. We dropped support for old Node.js versions, but API was not changed.
 
-PostCSS 8 supports plugins from PostCSS 7. You just need to update `postcss` dependency and tool, which run `postcss` (like `postcss-loader` or `postcss-cli`).
+PostCSS 8 supports plugins from PostCSS 7. You just need to update `postcss` dependency and tool, which run `postcss` (like `postcss-loader` or `postcss-cli`). But some PostCSS runners didn’t publish a new version with PostCSS 8.
 
 ## Webpack
 
+✅ Supports PostCSS 8
+
+1. Update `postcss-loader` to >= 4.0.2.
+2. Add `postcss` dependency to your project or update it to >= 8.1.
+
 ## CLI
+
+✅ Supports PostCSS 8
+
+1. Update `postcss-cli` to >= 8.0.
+2. Add `postcss` dependency to your project.
 
 ## JS API
 
+✅ Supports PostCSS 8
+
+1. Just update `postcss` dependency.
+2. If you have custom plugins you may want to update them to avoid warning. See [PostCSS 8.0 Migration Guide for Plugin Developers](https://evilmartians.com/chronicles/postcss-8-plugin-migration).
+
 ## Create React App
+
+❌ **Support [this PR](https://github.com/facebook/create-react-app/pull/9716)** to get PostCSS 8 in CRA 4.0.
+
+## Gatsby
+
+❌ **Support [this issue](https://github.com/gatsbyjs/gatsby/issues/26939)** to update PostCSS 8 in Gatsby.
 
 ## Next.js
 
+❌ **Support [this issue](https://github.com/vercel/next.js/issues/17242)** to update PostCSS 8 in Next.js.
+
 ## Nuxt.js
+
+❌ **Support [this issue](https://github.com/nuxt/nuxt.js/issues/8087)** to get PostCSS 8 in Nuxt.js 2.0.
 
 ## Rollup
 
-## Angular
+❌ **Support [this PR](https://github.com/egoist/rollup-plugin-postcss/pull/325)** to get PostCSS 8 in Rollup 2.0.

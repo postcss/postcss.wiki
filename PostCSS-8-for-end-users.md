@@ -27,18 +27,28 @@ PostCSS 8 supports plugins from PostCSS 7. You just need to update `postcss` dep
 
 ❌ **Support [this PR](https://github.com/facebook/create-react-app/pull/9716)** to get PostCSS 8 in CRA 4.0.
 
+For now, you need to avoid using PostCSS 8 plugins.
+
 ## Gatsby
 
 ❌ **Support [this issue](https://github.com/gatsbyjs/gatsby/issues/26939)** to update PostCSS 8 in Gatsby.
+
+For now, you need to avoid using PostCSS 8 plugins.
 
 ## Next.js
 
 ❌ **Support [this issue](https://github.com/vercel/next.js/issues/17242)** to update PostCSS 8 in Next.js.
 
+For now, you need to avoid using PostCSS 8 plugins.
+
 ## Nuxt.js
 
 ❌ **Support [this issue](https://github.com/nuxt/nuxt.js/issues/8087)** to get PostCSS 8 in Nuxt.js 2.0.
 
+For now, you need to avoid using PostCSS 8 plugins.
+
 ## Rollup
 
 ❌ **Support [this PR](https://github.com/egoist/rollup-plugin-postcss/pull/325)** to get PostCSS 8 in Rollup 2.0.
+
+For now, you need to avoid using PostCSS 8 plugins.

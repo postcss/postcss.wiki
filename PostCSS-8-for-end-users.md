@@ -30,6 +30,14 @@ PostCSS 8 supports plugins from PostCSS 7. You just need to update `postcss` dep
 1. Update `gulp-postcss` to >= 9.0.
 2. Add `postcss` dependency to your project.
 
+## Grunt
+
+✅ Supports PostCSS 8
+
+1. Move to `@lodder/grunt-postcss` >= 3.0.
+2. Add `postcss` dependency to your project.
+
+
 ## Create React App
 
 ❌ **Support [this PR](https://github.com/facebook/create-react-app/pull/9716)** to get PostCSS 8 in CRA 4.0.

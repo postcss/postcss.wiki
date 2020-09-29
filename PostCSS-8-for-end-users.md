@@ -55,6 +55,6 @@ For now, you need to avoid using PostCSS 8 plugins.
 
 ## Parcel
 
-❌ **Support [this PR](https://github.com/parcel-bundler/parcel/issues/5152)** to get PostCSS 8 in Parcel 2.0.
+❌ **Support [this PR](https://github.com/parcel-bundler/parcel/pull/5166)** to get PostCSS 8 in Parcel 2.0.
 
 For now, you need to avoid using PostCSS 8 plugins.

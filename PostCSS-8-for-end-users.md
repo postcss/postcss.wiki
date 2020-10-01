@@ -37,16 +37,17 @@ PostCSS 8 supports plugins from PostCSS 7. You just need to update `postcss` dep
 1. Move to `@lodder/grunt-postcss` >= 3.0.
 2. Add `postcss` dependency to your project.
 
+## Gatsby
+
+✅ Supports PostCSS 8
+
+1. Update to `gatsby-plugin-postcss` >= 3.0.
+2. Add `postcss` dependency to your project.
+
 
 ## Create React App
 
 ❌ **Support [this PR](https://github.com/facebook/create-react-app/pull/9716)** to get PostCSS 8 in CRA 4.0.
-
-For now, you need to avoid using PostCSS 8 plugins.
-
-## Gatsby
-
-❌ **Support [this issue](https://github.com/gatsbyjs/gatsby/issues/26939)** to update PostCSS 8 in Gatsby.
 
 For now, you need to avoid using PostCSS 8 plugins.
 

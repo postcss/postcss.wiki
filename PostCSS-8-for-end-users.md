@@ -6,10 +6,8 @@ PostCSS 8 supports plugins from PostCSS 7. You just need to update `postcss` dep
 
 ✅ Supports PostCSS 8
 
-1. Update `postcss-loader` to >= 4.0.2.
+1. Update `postcss-loader` to >= 4.0.3.
 2. Add `postcss` dependency to your project or update it to >= 8.1.
-
-If you have `[CSS] is not a PostCSS plugin`, replace `require('postcss-plugin')` to `postcss-plugin: {}` in PostCSS config or wait [for this PR](https://github.com/webpack-contrib/postcss-loader/pull/489).
 
 ## CLI
 

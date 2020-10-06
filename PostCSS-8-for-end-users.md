@@ -44,6 +44,13 @@ PostCSS 8 supports plugins from PostCSS 7. You just need to update `postcss` dep
 1. Update to `gatsby-plugin-postcss` >= 3.0.
 2. Add `postcss` dependency to your project.
 
+## Parcel
+
+✅ Supports PostCSS 8
+
+1. Update to [Parcel 2 nightly pre-release](https://v2.parceljs.org/getting-started/migration/).
+2. Add `postcss` dependency to your project.
+
 
 ## Create React App
 
@@ -66,11 +73,5 @@ For now, you need to avoid using PostCSS 8 plugins.
 ## Rollup
 
 ❌ **Support [this PR](https://github.com/egoist/rollup-plugin-postcss/pull/325)** to update PostCSS 8 in Rollup.
-
-For now, you need to avoid using PostCSS 8 plugins.
-
-## Parcel
-
-❌ **Support [this PR](https://github.com/parcel-bundler/parcel/pull/5166)** to get PostCSS 8 in Parcel 2.0.
 
 For now, you need to avoid using PostCSS 8 plugins.

@@ -48,7 +48,7 @@ PostCSS 8 supports plugins from PostCSS 7. You just need to update `postcss` dep
 
 ✅ Supports PostCSS 8
 
-1. Update to [Parcel 2 nightly pre-release](https://v2.parceljs.org/getting-started/migration/).
+1. Update to [Parcel 2 nightly pre-release](https://v2.parceljs.org/getting-started/migration/) `yarn add parcel@nightly`.
 2. Add `postcss` dependency to your project.
 
 

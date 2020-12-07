@@ -57,6 +57,14 @@ PostCSS 8 supports plugins from PostCSS 7. You just need to update `postcss` dep
 1. Update to [Parcel 2 nightly pre-release](https://v2.parceljs.org/getting-started/migration/) `yarn add parcel@nightly`.
 2. Add `postcss` dependency to your project.
 
+## Rollup
+
+
+✅ Supports PostCSS 8
+
+1. Update to `rollup-plugin-postcss` 4.0.
+2. Add `postcss` dependency to your project.
+
 
 ## Create React App
 
@@ -67,11 +75,5 @@ For now, you need to avoid using PostCSS 8 plugins.
 ## Nuxt.js
 
 ❌ **Support [this issue](https://github.com/nuxt/nuxt.js/issues/8087)** to get PostCSS 8 in Nuxt.js 2.0.
-
-For now, you need to avoid using PostCSS 8 plugins.
-
-## Rollup
-
-❌ **Support [this PR](https://github.com/egoist/rollup-plugin-postcss/pull/325)** to update PostCSS 8 in Rollup.
 
 For now, you need to avoid using PostCSS 8 plugins.

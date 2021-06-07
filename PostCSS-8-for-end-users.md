@@ -59,21 +59,21 @@ PostCSS 8 supports plugins from PostCSS 7. You just need to update `postcss` dep
 
 ## Rollup
 
-
 ✅ Supports PostCSS 8
 
 1. Update to `rollup-plugin-postcss` 4.0.
 2. Add `postcss` dependency to your project.
 
+## Nuxt.js
+
+✅ Supports PostCSS 8
+
+1. Update to `nuxt` ≥2.15.3.
+2. Use [nuxt/postcss8](https://github.com/nuxt/postcss8) module.
+
 
 ## Create React App
 
 ❌ **Support [this PR](https://github.com/facebook/create-react-app/pull/9716)** to get PostCSS 8 in CRA 4.0.
-
-For now, you need to avoid using PostCSS 8 plugins.
-
-## Nuxt.js
-
-❌ **Support [this issue](https://github.com/nuxt/nuxt.js/issues/8087)** to get PostCSS 8 in Nuxt.js 2.0.
 
 For now, you need to avoid using PostCSS 8 plugins.

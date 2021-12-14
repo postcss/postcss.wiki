@@ -74,6 +74,6 @@ PostCSS 8 supports plugins from PostCSS 7. You just need to update `postcss` dep
 
 ## Create React App
 
-❌ **Support [this PR](https://github.com/facebook/create-react-app/pull/9716)** to get PostCSS 8 in CRA 4.0.
+1. Update to `create-react-app` ≥3.0.
 
 For now, you need to avoid using PostCSS 8 plugins.
